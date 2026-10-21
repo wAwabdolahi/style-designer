@@ -25,7 +25,7 @@ export function Hero() {
                     با قدرت هوش مصنوعی, استایل رویایی خود را بسازید
                 </p>
                 <p className="hidden text-black font-BNazanin text-xs mt-2 md:block"> !ست های ترند,پبشنهاد های هوشمند و تجربه خرید آسان همه در یک جا</p>
-                <button className="mt-6 bg-black px-6 py-3 text-white flex w-fit items-center justify-between gap-2 rounded">
+                <button className="mt-6 bg-black px-6 py-3 text-white flex w-fit items-center justify-between gap-2 rounded-4xl">
                     <p className="text-xs font-BNazanin">شروع کنید</p>
                     <img src={nextArrow} alt="" className="w-5 h-5" />
                 </button>
