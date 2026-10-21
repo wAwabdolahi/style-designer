@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@theme{
+    --color-brown:#714923;
+    --color-cream:#f6f0e5;
+}
+@layer components{
+    .flex-center{
+        @apply flex justify-center items-center;
+    }
+    .imgIcons{
+        @apply w-5 h-5 hover:cursor-pointer md:block md:w-6 md:h-6;
+    }
+    .navbar-list li:hover{
+        @apply text-brown rounded-xl bg-cream duration-200;
+    }
+    .navbar-list li{
+        @apply px-1 py-2;
+    }
+}
