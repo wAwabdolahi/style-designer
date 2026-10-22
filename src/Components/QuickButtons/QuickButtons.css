@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@layer components{
+    .MainContainer{
+        @apply flex flex-wrap w-full justify-around items-center;
+    }
+    .card-layOut{
+        @apply flex flex-col rounded-2xl justify-center items-center px-2 py-4 w-[48%] md:w-[23%] mb-4 hover:cursor-pointer gap-1;
+    }
+    .icons{
+        @apply w-10 h-10 md:w-12 md:h-12;
+    }
+    .titr{
+        @apply text-lg md:text-2xl;
+    }
+    .subtitle{
+        @apply  text-sm font-normal md:text-xl;
+    }
+
+}

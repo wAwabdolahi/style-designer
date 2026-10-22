@@ -1,9 +1,9 @@
-import "../General.css";
+import "../../General.css";
 import "./NavBar.css";
-import hangerIcon from "../assets/hanger.png"
-import lineIcon from "../assets/line.png"
-import searchIcon from "../assets/search.png"
-import profileIcon from "../assets/user.png"
+import hangerIcon from "../../assets/hanger.png"
+import lineIcon from "../../assets/line.png"
+import searchIcon from "../../assets/search.png"
+import profileIcon from "../../assets/user.png"
 export function NavBar() {
     return (
         <div className="flex-center justify-between bg-cream-light px-4 py-2 md:px-8">
