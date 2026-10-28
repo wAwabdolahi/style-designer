@@ -72,7 +72,7 @@ export function Trend() {
   }
 
   return (
-    <section dir="rtl" className="px-4 py-6 md:px-12">
+    <section dir="rtl" className="px-4 py-6 md:px-12 md:w-[95%] md:m-auto">
       <div className="md:border-y md:border-gray-200 md:py-5">
         <div className="mb-4 flex items-center justify-between">
           <h2 className="font-titr text-2xl md:text-xl">ست های ترند روز</h2>
@@ -84,7 +84,6 @@ export function Trend() {
             <ArrowIcon />
           </a>
         </div>
-
         <div
           ref={sliderRef}
           className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 [scrollbar-width:none] md:grid md:grid-cols-5 md:gap-3 md:overflow-visible md:pb-0"

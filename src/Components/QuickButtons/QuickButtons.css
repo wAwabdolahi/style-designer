@@ -1,7 +1,7 @@
 @import "tailwindcss";
 @layer components{
     .MainContainer{
-        @apply flex flex-col flex-wrap w-[90%] md:flex-row justify-around items-center mx-auto;
+        @apply flex flex-col flex-wrap w-[95%] md:flex-row justify-around items-center mx-auto;
     }
     .card-layOut{
         @apply flex flex-row-reverse md:flex-col rounded-2xl justify-start md:justify-center items-center px-2 py-4 w-full md:w-[23%] mb-4 hover:cursor-pointer gap-1;

@@ -4,6 +4,7 @@ import { NavBar } from "./Components/NavBar/NavBar"
 import {Hero} from "./Components/Hero/Hero"
 import { QuickButtons } from './Components/QuickButtons/QuickButtons'
 import { Trend } from './Components/Trend/Trend'
+import {HowItWorks} from './Components/HowItWorks/HowItWorks'
 function App() {
 
   return (
@@ -12,6 +13,8 @@ function App() {
       <Hero></Hero>
       <QuickButtons></QuickButtons>
       <Trend></Trend>
+      <HowItWorks></HowItWorks>
+
     </>
   )
 }
