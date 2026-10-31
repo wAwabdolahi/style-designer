@@ -2,7 +2,7 @@ import "../../General.css";
 import "./Hero.css";
 import desktopImg from "../../assets/HeroDesktop.png";
 import mobileImg from "../../assets/HeroMobile.png";
-import nextArrow from '../../assets/next.png'
+import nextArrow from '../../assets/next-white.png'
 
 export function Hero() {
     return (
