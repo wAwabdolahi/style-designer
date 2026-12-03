@@ -41,12 +41,10 @@ export function FilterBar({
                 >
                     <span aria-hidden="true">☷</span>
                     فیلتر ها
-                    <ArrowIcon direction={mobileOpen ? "up" : "down"} />
+                    <ArrowIcon direction={mobileOpen ? "left" : "down"} />
                 </button>
                 <ClearFiltersButton onClick={handleClear} />
             </div>
-
-            {/* Filters row: dropdowns on one side, actions pinned to the top */}
             <div className="md:flex md:items-start md:gap-6">
                 <Collapse
                     open={mobileOpen}
@@ -70,7 +68,6 @@ export function FilterBar({
                         ))}
                     </div>
                 </Collapse>
-
                 <div className="filter-actions">
                     <ClearFiltersButton onClick={handleClear} />
                     {children}

@@ -6,7 +6,7 @@ import "../../General.css";
 import "./Footer.css";
 export function Footer() {
   return (
-    <footer className="bg-dark-brown rounded-t-4xl py-8 md:px-12">
+    <footer className="bg-dark-brown rounded-t-4xl py-4 md:px-12">
       <div className="footer-layout">
         <div className="footer-brand">
           <h1 className="footer-logo">MIROD</h1>

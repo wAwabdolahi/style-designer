@@ -2,7 +2,7 @@
 @reference "../../General.css";
 
 .navbar-header {
-    @apply relative z-10 w-full;
+    @apply relative z-10 w-full py-4 rounded-b-2xl;
 }
 
 /* Shared logo */

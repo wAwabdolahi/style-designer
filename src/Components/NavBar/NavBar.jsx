@@ -1,5 +1,5 @@
-
 import { useState } from "react";
+import { Link, NavLink, useLocation } from "react-router";
 import "../../General.css";
 import "./NavBar.css";
 import hangerIcon from "../../assets/hanger.png";
@@ -11,25 +11,26 @@ import trendIcon from "../../assets/fire-gray.png";
 import sparkleIcon from "../../assets/sparkle.png";
 import heartIcon from "../../assets/heart.png";
 import infoIcon from "../../assets/info.png";
-
+const menuItems = [
+    { label: "خانه", to: "/", icon: homeIcon },
+    { label: "ترندها", to: "/styles", icon: trendIcon },
+    { label: "ساخت استایل", icon: hangerIcon },
+    { label: "پیشنهاد هوشمند",to:"/smart",icon: sparkleIcon },
+    { label: "مورد علاقه", icon: heartIcon },
+    { label: "درباره ما", icon: infoIcon },
+];
 export function NavBar() {
     const [menuOpen, setMenuOpen] = useState(false);
+    const { pathname } = useLocation();
 
     const closeMenu = () => setMenuOpen(false);
-
-    const menuItems = [
-        { label: "خانه", icon: "home", active: true },
-        { label: "ترندها", icon: "trend" },
-        { label: "ساخت استایل", icon: "hanger" },
-        { label: "پیشنهاد هوشمند", icon: "sparkles" },
-        { label: "مورد علاقه", icon: "heart" },
-        { label: "درباره ما", icon: "info" },
-    ];
+    const isActive = (to) =>
+        to === "/" ? pathname === "/" : pathname.startsWith(to);
 
     return (
         <>
             <header className="navbar-header bg-cream-light">
-                {/* Mobile header */}
+
                 <div className="mobile-navbar">
                     <button
                         type="button"
@@ -41,61 +42,55 @@ export function NavBar() {
 
                     <p className="navbar-logo">MIROD</p>
 
-                    <button
-                        type="button"
-                        className="mobile-header-button"
-                        aria-label="باز کردن منو"
-                        aria-expanded={menuOpen}
-                        onClick={() => setMenuOpen(true)}
-                    >
+                    <button type="button" className="mobile-header-button" aria-label="باز کردن منو" aria-expanded={menuOpen} onClick={() => setMenuOpen(true)}>
                         <img src={lineIcon} alt="" className="imgIcons" />
                     </button>
                 </div>
-
-                {/* Desktop header — existing design */}
                 <div className="desktop-navbar">
                     <div className="desktop-search-area">
-                        <img
-                            src={profileIcon}
-                            alt="پروفایل"
-                            className="imgIcons"
-                        />
-
+                        <img src={profileIcon} alt="پروفایل" className="imgIcons"/>
                         <div className="desktop-search-divider" />
 
                         <div className="desktop-search">
                             <img src={searchIcon} alt="" />
-                            <input
-                                type="text"
-                                placeholder="...جستجوی برند ها، آیتم ها و استایل ها"
-                            />
+                            <input type="text" placeholder="...جستجوی برند ها، آیتم ها و استایل ها"/>
                         </div>
                     </div>
-
                     <div className="desktop-navigation">
                         <ul className="navbar-list">
-                            <li className="desktop-active">خانه</li>
-                            <li>ترندها</li>
-                            <li>مردانه</li>
-                            <li>زنانه</li>
-                            <li>مورد علاقه</li>
-                            <li>درباره ما</li>
-                        </ul>
+                            {menuItems.map((item) => {
+                                const active = item.to && isActive(item.to);
 
+                                return (
+                                    <li
+                                        key={item.label}
+                                        className={`relative ${active ? "desktop-active" : ""}`}
+                                    >
+                                        {item.to ? (
+                                            <Link
+                                                to={item.to}
+                                                aria-current={active ? "page" : undefined}
+                                                className="after:absolute after:inset-0 after:content-['']"
+                                            >
+                                                {item.label}
+                                            </Link>
+                                        ) : (
+                                            item.label
+                                        )}
+                                    </li>
+                                );
+                            })}
+                        </ul>
                         <p className="navbar-logo">MIROD</p>
                     </div>
                 </div>
             </header>
-
-            {/* Mobile overlay */}
             {menuOpen && (
                 <div
                     className="mobile-menu-overlay"
                     onClick={closeMenu}
                 />
             )}
-
-            {/* Mobile drawer */}
             <aside
                 id="mobile-navigation"
                 className={`mobile-menu ${menuOpen ? "mobile-menu-open" : ""}`}
@@ -116,18 +111,38 @@ export function NavBar() {
                 </div>
 
                 <nav className="mobile-menu-navigation" aria-label="منوی اصلی">
-                    {menuItems.map((item) => (
-                        <a
-                            key={item.label}
-                            href="#"
-                            className={`mobile-menu-item ${item.active ? "mobile-menu-item-active" : ""
-                                }`}
-                            onClick={closeMenu}
-                        >
-                            <span>{item.label}</span>
-                            <MenuIcon name={item.icon} />
-                        </a>
-                    ))}
+                    {menuItems.map((item) =>
+                        item.to ? (
+                            <NavLink
+                                key={item.label}
+                                to={item.to}
+                                end={item.to === "/"}
+                                onClick={closeMenu}
+                                className={({ isActive }) =>
+                                    `mobile-menu-item ${isActive ? "mobile-menu-item-active" : ""}`
+                                }
+                            >
+                                {({ isActive }) => (
+                                    <>
+                                        <span>{item.label}</span>
+                                        <DrawerIcon
+                                            src={isActive && item.activeIcon ? item.activeIcon : item.icon}
+                                        />
+                                    </>
+                                )}
+                            </NavLink>
+                        ) : (
+                            <a
+                                key={item.label}
+                                href="#"
+                                className="mobile-menu-item"
+                                onClick={closeMenu}
+                            >
+                                <span>{item.label}</span>
+                                <DrawerIcon src={item.icon} />
+                            </a>
+                        )
+                    )}
                 </nav>
 
                 <div className="mobile-menu-divider" />
@@ -145,21 +160,6 @@ export function NavBar() {
     );
 }
 
-function MenuIcon({ name }) {
-    const icons = {
-        home: homeIcon,
-        trend: trendIcon,
-        hanger: hangerIcon,
-        sparkles: sparkleIcon,
-        heart: heartIcon,
-        info: infoIcon,
-    };
-
-    return (
-        <img
-            src={icons[name]}
-            alt=""
-            className="drawer-icon"
-        />
-    );
+function DrawerIcon({ src }) {
+    return <img src={src} alt="" className="drawer-icon" />;
 }

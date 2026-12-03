@@ -5,7 +5,7 @@ const cards = [
   { id: 1, title: "استایل فرمال و تاکسیدو کلاسیک مردانه", tags: ["بهارفصل", "رسمی", "کاری"], img: "../../src/assets/trend1.png" },
   { id: 2, title: "استایل مینیمال لتین و ساحلی زنانه", tags: ["تابستان", "بهار", "روزمره"], img: "../../src/assets/trend2.png" },
   { id: 3, title: "استایل استریت‌ور / خیابانی مردانه", tags: ["پاییز", "دانشگاه", "جدید", "روزمره"], img: "../../src/assets/trend3.png" },
-  { id: 4, title: "استایل الگانت پاییزه با ترنچ‌کت زنانه", tags: ["قرار", "کاری", "پاییز"], img: "../../src/assets/trend4.png" },
+  { id: 4, title: "استایل الگانت پاییزه با ترنچ‌ کت زنانه", tags: ["قرار", "کاری", "پاییز"], img: "../../src/assets/trend4.png" },
   { id: 5, title: "استایل اسمارت کژوال مردانه", tags: ["بهار", "پاییز", "روزمره", "کاری"], img: "../../src/assets/trend5.png" },
 ];
 
@@ -86,7 +86,7 @@ export function Trend() {
         </div>
         <div
           ref={sliderRef}
-          className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 [scrollbar-width:none] md:grid md:grid-cols-5 md:gap-3 md:overflow-visible md:pb-0"
+          className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4 scrollbar-none md:grid md:grid-cols-5 md:gap-3 md:overflow-visible md:pb-0"
         >
           {cards.map((card, i) => (
             <article
@@ -104,15 +104,16 @@ export function Trend() {
                   type="button"
                   aria-label="افزودن به مورد علاقه"
                   onClick={() => toggleLike(card.id)}
-                  className="absolute left-2 top-2 flex h-10 w-10 items-center justify-center rounded-full text-ashen hover:cursor-pointer md:h-5 md:w-5"
+                  className={`absolute left-2 top-2 flex h-10 w-10 items-center justify-center rounded-full hover:cursor-pointer md:h-5 md:w-5 ${liked.includes(card.id) ? "text-red-500" : "text-ashen"
+                    }`}
                 >
                   <HeartIcon filled={liked.includes(card.id)} />
                 </button>
               </div>
-              <h3 className="mt-2 truncate font-inter text-base font-bold md:text-[10px]">
+              <h3 className="mt-2 truncate font-inter text-sm font-bold md:text-[14px]">
                 {card.title}
               </h3>
-              <p className="mt-1 flex gap-2 font-inteer text-base text-ashen md:gap-1 md:text-[8px]">
+              <p className="mt-1 flex gap-2 font-inteer text-sm text-ashen md:gap-1 md:text-[10px]">
                 {card.tags.map((tag) => (
                   <span key={tag}>#{tag}</span>
                 ))}

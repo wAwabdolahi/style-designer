@@ -1,29 +1,34 @@
 import './App.css'
 import './General.css'
+import { BrowserRouter, Routes, Route } from "react-router";
 import { Layout } from './Components/Layout'
 import { Home } from './HomePage'
 import { OutfitDetail } from './Components/OutfitDetail/OutfitDetail'
-import {ProductListing} from './Pages/ProductListing'
-import { BrowserRouter, Routes, Route } from "react-router";
+import { ProductListing } from './Pages/ProductListing'
+import { SmartSuggest } from './Pages/SmartSuggest'
+import { OutfitShop } from './Pages/OutfitShop'
+import { Login } from './Pages/Login'
+import { Signup } from './Pages/Signup'
+import { VerifyCode } from './Pages/VerifyCode'
+import { Profile } from './Pages/Profile'
+
 function App() {
-
   return (
-    <>
-      <BrowserRouter>
-        <Routes>
-          <Route element={<Layout />}>
-            <Route path="/" element={<Home />} />
-          </Route>
-          <Route element={<Layout />}>
-            <Route path="/styles" element={<ProductListing />} />
-          </Route>
-          <Route element={<Layout />}>
-            <Route path="/outfitDetail" element={<OutfitDetail />} />
-          </Route>
-        </Routes>
-      </BrowserRouter>
-
-    </>
+    <BrowserRouter>
+      <Routes>
+        <Route element={<Layout />}>
+          <Route path="/" element={<Home />} />
+          <Route path="/trends" element={<ProductListing />} />
+          <Route path="/outfit" element={<OutfitDetail />} />
+          <Route path="/smart" element={<SmartSuggest />} />
+          <Route path="/shop" element={<OutfitShop />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/signup" element={<Signup />} />
+          <Route path="/verify" element={<VerifyCode />} />
+          <Route path="/profile" element={<Profile />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
   )
 }
 

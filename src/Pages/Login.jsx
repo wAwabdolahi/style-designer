@@ -1,0 +1,38 @@
+import { Link, useNavigate } from "react-router";
+import { AuthCard } from "../Components/Auth/AuthCard";
+import { TextField } from "../Components/Auth/Fields";
+import { useField } from "../Components/Auth/useField";
+import { digitsOnly, validatePhone } from "../Components/Auth/validators";
+
+export function Login() {
+    const navigate = useNavigate();
+    const phone = useField({ sanitize: (v) => digitsOnly(v, 11), validate: validatePhone });
+
+    const handleSubmit = (event) => {
+        event.preventDefault();
+        phone.touch();
+        if (!phone.isValid) return;
+
+        // TODO: ask the backend to send a code to phone.value
+        navigate("/verify", { state: { phone: phone.value, next: "/profile" } });
+    };
+
+    return (
+        <AuthCard
+            title="ورود به حساب کاربری"
+            subtitle={<>هنوز ثبت نام نکرده اید؟ <Link to="/signup" className="auth-link">ثبت نام</Link></>}
+            onSubmit={handleSubmit}
+        >
+            <TextField
+                label="شماره موبایل خود را وارد کنید."
+                placeholder="شماره موبایل"
+                inputMode="numeric"
+                autoComplete="tel"
+                error={phone.error}
+                valid={phone.valid}
+                {...phone.props}
+            />
+            <button type="submit" className="auth-btn">ادامه ورود به حساب</button>
+        </AuthCard>
+    );
+}

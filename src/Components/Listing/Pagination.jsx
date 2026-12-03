@@ -29,7 +29,7 @@ export function Pagination({ currentPage, totalPages, onGoTo, maxButtons = 6 }) 
                 aria-label="صفحه قبل"
                 className="page-arrow"
             >
-                <ArrowIcon direction="left" />
+                <ArrowIcon direction="down" />
             </button>
 
             {numbers.map((number) => (
@@ -64,7 +64,7 @@ export function Pagination({ currentPage, totalPages, onGoTo, maxButtons = 6 }) 
                 aria-label="صفحه بعد"
                 className="page-arrow"
             >
-                <ArrowIcon direction="right" />
+                <ArrowIcon direction="up" />
             </button>
 
             <form className="page-form" onSubmit={handleSubmit}>

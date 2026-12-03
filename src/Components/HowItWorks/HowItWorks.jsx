@@ -52,7 +52,7 @@ export function HowItWorks() {
                 <div className="flex h-12 w-12 items-center justify-center rounded-full bg-cream-light text-brown md:h-16 md:w-16">
                   <img src={Icon} alt="" className="h-6 w-6 object-contain" />
                 </div>
-                <span className="hidden h-8 w-8 items-center justify-center rounded-full bg-brown/15 font-inter text-xs text-brown md:flex">
+                <span className="hidden font-bold h-8 w-8 items-center justify-center rounded-full bg-brown/15 font-inter text-base text-brown md:flex">
                   {id}
                 </span>
                 <h3 className="font-inter text-[10px] font-bold md:text-base">

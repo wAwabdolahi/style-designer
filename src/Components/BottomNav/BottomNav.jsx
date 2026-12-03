@@ -1,9 +1,7 @@
 import { NavLink } from "react-router";
 import "../../General.css";
 
-// Change the paths/file names to match your assets.
-// activeIcon is the version shown when the tab is selected (e.g. the filled brown house).
-// If you only have one icon per tab, set activeIcon to the same import.
+
 import profileIcon from "../../assets/user-gray.png";
 import trendIcon from "../../assets/fire-gray.png";
 import cameraIcon from "../../assets/camera.png";

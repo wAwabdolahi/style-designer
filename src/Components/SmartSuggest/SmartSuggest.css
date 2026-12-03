@@ -1,0 +1,63 @@
+@reference "../../General.css";
+
+@layer components {
+.suggest-card {
+    @apply mx-auto max-w-4xl;
+}
+    .suggest-title {
+        @apply text-center font-titr text-lg text-dark-brown md:text-3xl;
+    }
+    .suggest-subtitle {
+        @apply mt-2 text-center font-inter text-xs font-medium text-dark-brown;
+    }
+
+    .upload-zone {
+        @apply mx-auto mt-6 grid max-w-xl grid-cols-2 items-center gap-4 rounded-2xl border border-dashed border-silver p-4 md:grid-cols-[1fr_auto] md:gap-x-8 md:p-6;
+    }
+    .upload-text {
+        @apply col-start-1 row-start-1 font-inter text-sm font-medium leading-6 text-dark-brown md:text-xs md:leading-5;
+    }
+    .upload-box {
+        @apply col-start-2 row-start-1 flex aspect-3/4 w-32 flex-col items-center justify-center justify-self-center gap-2 overflow-hidden rounded-2xl border-2 border-ashen/40 text-center font-inter text-[10px] font-bold text-ashen hover:cursor-pointer md:row-span-2 md:w-36 md:text-xs;
+    }
+    .source-buttons {
+        @apply col-span-2 row-start-2 flex justify-center gap-3 md:col-span-1 md:col-start-1 md:flex-col md:items-stretch;
+    }
+    .source-btn {
+        @apply flex flex-1 flex-col items-center justify-center gap-1 rounded-full border border-brown bg-cream-light px-4 py-2 font-inter text-[10px] text-brown transition-colors hover:bg-cream md:flex-none;
+    }
+
+    .suggest-filters-title {
+        @apply mt-6 text-center font-inter text-sm font-bold text-dark-brown md:text-xs;
+    }
+    .suggest-filters {
+        @apply mt-4 flex flex-col gap-4 md:flex-row md:items-center md:justify-center md:gap-6;
+    }
+    .suggest-group {
+        @apply flex flex-col gap-2 md:flex-row md:items-center md:gap-3;
+    }
+    .suggest-label {
+        @apply font-inter text-sm font-medium text-dark-brown md:text-xs;
+    }
+    .pill {
+        @apply flex items-center gap-2 rounded-full border bg-cream-light px-4 py-2 font-inter text-xs text-dark-brown transition-colors;
+    }
+    .pill-idle {
+        @apply border-silver hover:border-brown;
+    }
+    .pill-active {
+        @apply border-brown font-bold;
+    }
+    .pill-link {
+        @apply h-px w-4 bg-silver md:w-3;
+    }
+    .suggest-actions {
+        @apply mt-6 flex flex-col gap-3 border-t border-silver/50 pt-5 md:flex-row md:justify-center md:gap-6 md:border-0 md:pt-0;
+    }
+    .suggest-primary {
+        @apply flex w-full items-center justify-center gap-2 rounded-full bg-brown px-6 py-3 font-inter text-sm text-white md:w-auto;
+    }
+    .suggest-secondary {
+        @apply flex w-full items-center justify-center gap-2 rounded-full border border-brown px-6 py-3 font-inter text-sm text-brown md:w-auto;
+    }
+}
