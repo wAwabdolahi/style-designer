@@ -94,7 +94,7 @@
         @apply flex justify-center gap-3;
     }
     .otp-box {
-        @apply h-10 w-10 rounded-lg border border-silver bg-cream-light text-center font-inter text-base text-dark-brown outline-none focus:border-brown;
+        @apply h-10 w-10 rounded-lg border border-silver bg-cream-light text-center font-inter text-base text-brown outline-none focus:border-brown;
     }
     .otp-box-filled {
         @apply border-brown bg-cream;

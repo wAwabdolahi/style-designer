@@ -1,10 +1,37 @@
 import { useState } from "react";
 
+// multi filters hold an array of chosen values, normal filters hold one string
 const emptyValues = (filters) =>
-    Object.fromEntries(filters.map((filter) => [filter.name, ""]));
+    Object.fromEntries(filters.map((filter) => [filter.name, filter.multi ? [] : ""]));
 
-export function useListing(products, filters, pageSize = 15) {
-    const [values, setValues] = useState(() => emptyValues(filters));
+const toList = (value) => (Array.isArray(value) ? value : value ? [value] : []);
+
+/*
+  A product matches when:
+  - filters that look at DIFFERENT product fields must all match (AND)
+  - filters that look at the SAME field are joined with OR
+  - a product field can be a single value or an array (e.g. several seasons)
+*/
+function matches(product, filters, values) {
+    const wanted = {};
+    filters.forEach((filter) => {
+        const list = toList(values[filter.name]);
+        if (list.length) wanted[filter.field] = [...(wanted[filter.field] ?? []), ...list];
+    });
+
+    return Object.entries(wanted).every(([field, list]) => {
+        const own = product[field];
+        return Array.isArray(own) ? own.some((v) => list.includes(v)) : list.includes(own);
+    });
+}
+
+/*
+  Holds all the listing logic (filters, favorites, pagination).
+  filters: [{ name, field, multi? }]
+  initialValues: optional filters that start selected, e.g. { age: "کودک" }
+*/
+export function useListing(products, filters, pageSize = 15, initialValues = {}) {
+    const [values, setValues] = useState(() => ({ ...emptyValues(filters), ...initialValues }));
     const [favorites, setFavorites] = useState([]);
     const [page, setPage] = useState(1);
 
@@ -26,11 +53,7 @@ export function useListing(products, filters, pageSize = 15) {
         );
     };
 
-    const filtered = products.filter((product) =>
-        filters.every(
-            (filter) => !values[filter.name] || product[filter.field] === values[filter.name]
-        )
-    );
+    const filtered = products.filter((product) => matches(product, filters, values));
 
     const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
     const currentPage = Math.min(page, totalPages);

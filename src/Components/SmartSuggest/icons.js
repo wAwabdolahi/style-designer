@@ -1,6 +1,6 @@
 
-import imagePlus from "../../assets/addpicture.png";
-import gallery from "../../assets/addpictureBrown.png"; 
+import imagePlus from "../../assets/new-pic.png";
+import gallery from "../../assets/gallery.png"; 
 import camera from "../../assets/camera-brown.png";
 import sparkleWhite from "../../assets/star-w.png";
 import arrowLeft from "../../assets/next-brown.png";

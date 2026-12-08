@@ -11,14 +11,16 @@ import trendIcon from "../../assets/fire-gray.png";
 import sparkleIcon from "../../assets/sparkle.png";
 import heartIcon from "../../assets/heart.png";
 import infoIcon from "../../assets/info.png";
+
 const menuItems = [
     { label: "خانه", to: "/", icon: homeIcon },
-    { label: "ترندها", to: "/styles", icon: trendIcon },
-    { label: "ساخت استایل", icon: hangerIcon },
-    { label: "پیشنهاد هوشمند",to:"/smart",icon: sparkleIcon },
-    { label: "مورد علاقه", icon: heartIcon },
+    { label: "ترندها", to: "/trends", icon: trendIcon },
+    { label: "ساخت استایل",to:"/build", icon: hangerIcon },
+    { label: "پیشنهاد هوشمند",to:"/smart", icon: sparkleIcon },
+    { label: "مورد علاقه",to:"/favorites", icon: heartIcon },
     { label: "درباره ما", icon: infoIcon },
 ];
+
 export function NavBar() {
     const [menuOpen, setMenuOpen] = useState(false);
     const { pathname } = useLocation();
@@ -30,7 +32,6 @@ export function NavBar() {
     return (
         <>
             <header className="navbar-header bg-cream-light">
-
                 <div className="mobile-navbar">
                     <button
                         type="button"
@@ -40,22 +41,34 @@ export function NavBar() {
                         <img src={searchIcon} alt="" className="imgIcons" />
                     </button>
 
-                    <p className="navbar-logo">MIROD</p>
-
-                    <button type="button" className="mobile-header-button" aria-label="باز کردن منو" aria-expanded={menuOpen} onClick={() => setMenuOpen(true)}>
+                    <Link to="/" className="navbar-logo">MIROD</Link>
+                    <button
+                        type="button"
+                        className="mobile-header-button"
+                        aria-label="باز کردن منو"
+                        aria-expanded={menuOpen}
+                        onClick={() => setMenuOpen(true)}
+                    >
                         <img src={lineIcon} alt="" className="imgIcons" />
                     </button>
                 </div>
                 <div className="desktop-navbar">
                     <div className="desktop-search-area">
-                        <img src={profileIcon} alt="پروفایل" className="imgIcons"/>
+                        <Link to="/profile" aria-label="پروفایل">
+                            <img src={profileIcon} alt="" className="imgIcons" />
+                        </Link>
+
                         <div className="desktop-search-divider" />
 
                         <div className="desktop-search">
                             <img src={searchIcon} alt="" />
-                            <input type="text" placeholder="...جستجوی برند ها، آیتم ها و استایل ها"/>
+                            <input
+                                type="text"
+                                placeholder="...جستجوی برند ها، آیتم ها و استایل ها"
+                            />
                         </div>
                     </div>
+
                     <div className="desktop-navigation">
                         <ul className="navbar-list">
                             {menuItems.map((item) => {
@@ -81,7 +94,8 @@ export function NavBar() {
                                 );
                             })}
                         </ul>
-                        <p className="navbar-logo">MIROD</p>
+
+                        <Link to="/" className="navbar-logo">MIROD</Link>
                     </div>
                 </div>
             </header>
@@ -107,7 +121,7 @@ export function NavBar() {
                         ×
                     </button>
 
-                    <p className="navbar-logo">MIROD</p>
+                    <Link to="/" className="navbar-logo" onClick={closeMenu}>MIROD</Link>
                 </div>
 
                 <nav className="mobile-menu-navigation" aria-label="منوی اصلی">
@@ -147,14 +161,14 @@ export function NavBar() {
 
                 <div className="mobile-menu-divider" />
 
-                <a
-                    href="#"
+                <Link
+                    to="/login"
                     className="mobile-menu-item mobile-login-item"
                     onClick={closeMenu}
                 >
                     <span>ورود / ثبت نام</span>
                     <img src={profileIcon} alt="" />
-                </a>
+                </Link>
             </aside>
         </>
     );

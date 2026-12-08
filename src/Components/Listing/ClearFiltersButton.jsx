@@ -1,8 +1,9 @@
 import "./Listing.css";
 
-export function ClearFiltersButton({ onClick }) {
+// active: true while some filter is selected (the button turns brown)
+export function ClearFiltersButton({ onClick, active = false }) {
     return (
-        <button type="button" onClick={onClick} className="clear-btn">
+        <button type="button" onClick={onClick} className={`clear-btn ${active ? "clear-btn-active" : ""}`}>
             حذف فیلتر ها
             <svg
                 aria-hidden="true"

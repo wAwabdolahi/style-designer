@@ -2,6 +2,7 @@ import './App.css'
 import './General.css'
 import { BrowserRouter, Routes, Route } from "react-router";
 import { Layout } from './Components/Layout'
+import { Favorites } from './Pages/Favorites';
 import { Home } from './HomePage'
 import { OutfitDetail } from './Components/OutfitDetail/OutfitDetail'
 import { ProductListing } from './Pages/ProductListing'
@@ -11,6 +12,8 @@ import { Login } from './Pages/Login'
 import { Signup } from './Pages/Signup'
 import { VerifyCode } from './Pages/VerifyCode'
 import { Profile } from './Pages/Profile'
+import { BuildStyle } from './Pages/BuildStyle';
+import {SuggestedStyles} from './Pages/SuggestedStyles'
 
 function App() {
   return (
@@ -26,6 +29,9 @@ function App() {
           <Route path="/signup" element={<Signup />} />
           <Route path="/verify" element={<VerifyCode />} />
           <Route path="/profile" element={<Profile />} />
+          <Route path="/favorites" element={<Favorites />} />
+          <Route path="/build" element={<BuildStyle />} />
+          <Route path="/smart/suggestions" element={<SuggestedStyles />} />
         </Route>
       </Routes>
     </BrowserRouter>

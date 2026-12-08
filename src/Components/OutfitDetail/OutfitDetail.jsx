@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router";
 import "../../General.css";
 import setpic from "../../assets/trend5.png";
 import hangerIconWhite from "../../assets/hanger-white.png";
@@ -93,7 +94,11 @@ export function OutfitDetail() {
                         alt=""
                     />
                 </button>
-                <button className="flex w-full border border-brown justify-center items-center rounded-xl gap-2 py-3 text-brown hover:cursor-pointer font-inter text-sm">
+
+                <Link
+                    to="/shop"
+                    className="flex w-full border border-brown justify-center items-center rounded-xl gap-2 py-3 text-brown hover:cursor-pointer font-inter text-sm"
+                >
                     <img
                         src={shoppingBagIcon}
                         className="h-7 w-7"
@@ -105,7 +110,7 @@ export function OutfitDetail() {
                         className="scale-x-[-1] h-7 w-7"
                         alt=""
                     />
-                </button>
+                </Link>
             </div>
             <div
                 dir="rtl"
@@ -122,7 +127,7 @@ export function OutfitDetail() {
                             <img
                                 src={chevronIcon}
                                 alt=""
-                                className="h-6 w-6 scale-x-[-1] shrink-0"
+                                className="h-4 w-4 scale-x-[-1] shrink-0"
                             />
                             <p className="font-inter text-sm">
                                 {item.name}

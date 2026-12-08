@@ -167,3 +167,10 @@
 .drawer-icon {
     @apply w-6 h-6 object-contain shrink-0;
 }
+.navbar-header {
+    box-shadow: 0 2px 6px rgba(113, 73, 35, 0.08);
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+}
+a.navbar-logo { transition: color 0.2s; }
+a.navbar-logo:hover { color: #714923; }

@@ -36,7 +36,7 @@ export function SmartSuggest() {
                         <img src={icons.sparkleWhite} alt="" className="h-5 w-5" />
                         پیشنهاد بهترین استایل
                     </button>
-                    <Link to="/trends" className="suggest-secondary">
+                    <Link to="/smart/suggestions" className="suggest-secondary">
                         مشاهده تمام استایل‌های پیشنهادی
                         <img src={icons.arrowLeft} alt="" className="h-5 w-5 scale-x-[-1]" />
                     </Link>

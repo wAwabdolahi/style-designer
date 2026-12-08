@@ -12,7 +12,7 @@ const tabs = [
     { to: "/profile", label: "پروفایل", icon: profileIcon, activeIcon: profileIcon },
     { to: "/trends", label: "ترندها", icon: trendIcon, activeIcon: trendIcon },
     { to: "/upload", label: "آپلود عکس", icon: cameraIcon, activeIcon: cameraIcon, raised: true },
-    { to: "/styles", label: "استایل‌ها", icon: stylesIcon, activeIcon: stylesIcon },
+    { to: "/build", label: "ساخت استایل", icon: stylesIcon, activeIcon: stylesIcon },
     { to: "/", label: "خانه", icon: homeIcon, activeIcon: homeActiveIcon },
 ];
 

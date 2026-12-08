@@ -1,4 +1,5 @@
-
+/* @reference lets @apply use the colors/fonts from General.css
+   without duplicating Tailwind's CSS output in this file. */
 @reference "../../General.css";
 
 @layer components {
@@ -16,6 +17,9 @@
     }
     .clear-btn {
         @apply inline-flex shrink-0 items-center gap-2 text-xs text-ashen transition-colors hover:text-brown;
+    }
+    .clear-btn-active {
+    @apply text-brown;
     }
     .filter-list {
         @apply mt-4 flex flex-col gap-3 md:mt-0 md:flex-row md:items-start md:gap-6;
@@ -48,6 +52,9 @@
     .arrow {
         @apply h-3 w-3 shrink-0 transition-transform duration-300;
     }
+
+    /* ---------- smooth open/close ----------
+       Animates height by transitioning grid rows from 0fr to 1fr. */
     .smooth-collapse {
         @apply invisible grid grid-rows-[0fr] opacity-0 transition-[grid-template-rows,opacity,visibility] duration-300 ease-out;
     }
@@ -70,7 +77,7 @@
         @apply py-16 text-center text-sm text-ashen;
     }
     .product-card {
-        @apply min-w-0 rounded-xl bg-cream p-2;
+        @apply relative min-w-0 rounded-xl bg-cream p-2;
     }
     .product-media {
         @apply relative aspect-3/4 w-full overflow-hidden rounded-lg bg-cream-light;
@@ -79,7 +86,7 @@
         @apply absolute inset-0 block h-full w-full;
     }
     .heart-btn {
-        @apply absolute left-2 top-2 flex h-6 w-6 items-center justify-center rounded-full bg-white/80 text-ashen transition-colors;
+        @apply absolute left-2 top-2 z-10 flex h-6 w-6 items-center justify-center rounded-full bg-white/80 text-ashen transition-colors;
     }
     .heart-btn-active {
         @apply text-red-600;
@@ -113,4 +120,26 @@
     .page-submit {
         @apply rounded-full bg-brown px-3 py-1 text-white;
     }
+}
+
+@layer components {
+    /* cards that can be picked (build-your-style page) */
+    .product-card-selectable {
+        @apply cursor-pointer border-2 border-transparent transition-all has-[:focus-visible]:border-brown;
+    }
+    .product-card-selected {
+        @apply border-brown shadow-md;
+    }
+    .select-badge {
+        @apply absolute right-2 top-2 flex h-6 w-6 items-center justify-center rounded-full bg-brown text-white shadow;
+    }
+}
+.page-input {
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+.page-input::-webkit-outer-spin-button,
+.page-input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
 }
