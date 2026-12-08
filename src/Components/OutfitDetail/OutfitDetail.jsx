@@ -30,7 +30,7 @@ export function OutfitDetail() {
             dir="rtl"
             className="grid grid-cols-1 md:grid-cols-[0.85fr_1fr_0.85fr] md:grid-rows-[395px] md:[direction:ltr] gap-5 md:gap-6 px-4 py-12 md:px-12 bg-cream-light"
         >
-            <div className="relative w-full overflow-hidden rounded-xl border border-brown bg-cream md:h-full md:max-w-[340px] md:justify-self-center">
+            <div className="relative w-full overflow-hidden rounded-xl border border-brown bg-cream md:h-full md:max-w-85 md:justify-self-center">
                 <img
                     src={setpic}
                     alt="Outfit"
@@ -57,7 +57,7 @@ export function OutfitDetail() {
             </div>
             <div
                 dir="rtl"
-                className="flex flex-col gap-3 min-w-0 md:h-[395px]">
+                className="flex flex-col gap-3 min-w-0 md:h-98.75">
                 <h2 className="font-inter font-bold text-xl">
                     استایل اسمارت کژوال مردانه
                 </h2>
@@ -114,14 +114,14 @@ export function OutfitDetail() {
             </div>
             <div
                 dir="rtl"
-                className="flex flex-col rounded-xl border border-brown p-3 font-inter bg-cream gap-2 md:h-[395px] overflow-y-auto min-w-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+                className="flex flex-col rounded-xl border border-brown p-3 font-inter bg-cream gap-2 md:h-98.75 overflow-y-auto min-w-0 scrollbar-none [&::-webkit-scrollbar]:hidden">
                 <h2 className="text-brown font-cookie text-xl mb-1 shrink-0">
                     اقلام این استایل
                 </h2>
                 {outfitItems.map((item) => (
                     <div
                         key={item.id}
-                        className="flex justify-between items-center p-1.5 bg-cream-light rounded-xl min-h-[64px] shrink-0 hover:cursor-pointer"
+                        className="flex justify-between items-center p-1.5 bg-cream-light rounded-xl min-h-16 shrink-0 hover:cursor-pointer"
                     >
                         <div className="flex items-center min-w-0">
                             <img
