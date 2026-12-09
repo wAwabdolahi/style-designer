@@ -1,9 +1,9 @@
 import { Link } from "react-router";
 import "../../General.css";
-import kidsIcon from "../../assets/quick-kids.png";
-import trendIcon from "../../assets/quick-trend.png";
-import buildIcon from "../../assets/quick-build.png";
-import smartIcon from "../../assets/quick-smart.png";
+import kidsIcon from "../../assets/icons/home/quick-kids.png";
+import trendIcon from "../../assets/icons/home/quick-trend.png";
+import buildIcon from "../../assets/icons/home/quick-build.png";
+import smartIcon from "../../assets/icons/home/quick-smart.png";
 
 const cards = [
     { to: `/trends?age=${encodeURIComponent("کودک")}`, icon: kidsIcon, title: "استایل بچگانه", text: "ترند لباس های کودک و نوجوان" },

@@ -2,12 +2,12 @@ import { NavLink } from "react-router";
 import "../../General.css";
 
 
-import profileIcon from "../../assets/user-gray.png";
-import trendIcon from "../../assets/fire-gray.png";
-import cameraIcon from "../../assets/camera.png";
-import stylesIcon from "../../assets/hanger-gray.png";
-import homeIcon from "../../assets/home.png";
-import homeActiveIcon from "../../assets/home-active.png";
+import profileIcon from "../../assets/icons/nav/user-gray.png";
+import trendIcon from "../../assets/icons/nav/fire-gray.png";
+import cameraIcon from "../../assets/icons/nav/camera.png";
+import stylesIcon from "../../assets/icons/nav/hanger-gray.png";
+import homeIcon from "../../assets/icons/nav/home.png";
+import homeActiveIcon from "../../assets/icons/nav/home-active.png";
 const tabs = [
     { to: "/profile", label: "پروفایل", icon: profileIcon, activeIcon: profileIcon },
     { to: "/trends", label: "ترندها", icon: trendIcon, activeIcon: trendIcon },

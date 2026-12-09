@@ -1,5 +1,5 @@
 import { OptionRow } from "./OptionRow";
-import { icons } from "./icons";
+import { icons } from "../../assets/icons";
 import { formatPrice } from "./format";
 import "./OutfitShop.css";
 

@@ -1,8 +1,8 @@
-import trend1 from "../assets/trend1.png";
-import trend2 from "../assets/trend2.png";
-import trend3 from "../assets/trend3.png";
-import trend4 from "../assets/trend4.png";
-import trend5 from "../assets/trend5.png";
+import trend1 from "../assets/images/trends/trend1.png";
+import trend2 from "../assets/images/trends/trend2.png";
+import trend3 from "../assets/images/trends/trend3.png";
+import trend4 from "../assets/images/trends/trend4.png";
+import trend5 from "../assets/images/trends/trend5.png";
 
 export const ageOptions = ["بزرگسال", "نوجوان", "کودک"];
 const baseProducts = [

@@ -1,5 +1,5 @@
 import { useEffect, useId, useRef, useState } from "react";
-import { icons } from "./icons";
+import { icons } from "../../assets/icons";
 import { digitsOnly } from "./validators";
 import "./Auth.css";
 
@@ -104,7 +104,7 @@ export function SelectField({ label, icon, value, options, onChange, placeholder
                     <span className={value ? "" : "text-ashen/50"}>{value || placeholder}</span>
                     {/* image points left when closed, down when open */}
                     <img
-                        src={icons.chevron}
+                        src={icons.chevronBlack}
                         alt=""
                         className={`h-3 w-3 transition-transform duration-200 ${open ? "-rotate-90" : ""}`}
                     />

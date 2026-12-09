@@ -1,10 +1,10 @@
-import hero from "../assets/trend5.png";
-import coat from "../assets/coat.png";
-import shirt from "../assets/shirt.png";
-import belt from "../assets/belt.png";
-import pants from "../assets/pants.png";
-import shoe from "../assets/shoe.png";
-import watch from "../assets/watch.png";
+import hero from "../assets/images/trends/trend5.png";
+import coat from "../assets/images/items/coat.png";
+import shirt from "../assets/images/items/shirt.png";
+import belt from "../assets/images/items/belt.png";
+import pants from "../assets/images/items/pants.png";
+import shoe from "../assets/images/items/shoe.png";
+import watch from "../assets/images/items/watch.png";
 
 // Each item has two buying options: economic and luxury.
 // option = { store (domain), name (product name at that store), price (number, in toman) }

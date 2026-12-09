@@ -1,5 +1,5 @@
 import { Fragment } from "react";
-import { icons } from "./icons";
+import { icons } from "../../assets/icons";
 import "./SmartSuggest.css";
 
 const occasions = [

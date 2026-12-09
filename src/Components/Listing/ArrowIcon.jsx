@@ -1,4 +1,4 @@
-import arrowIcon from "../../assets/chevron-black.png";
+import arrowIcon from "../../assets/icons/arrows/chevron-black.png";
 import "./Listing.css";
 const rotation = {
     left: "rotate-0",

@@ -1,9 +1,9 @@
 import { Fragment } from "react";
-import starIcon from "../../assets/star.png"
-import controlPanelIcon from "../../assets/control-panel.png"
-import seeIcon from "../../assets/see.png"
-import shoppingBegicon from "../../assets/shopping-bag.png"
-import chevronicon from "../../assets/chevron.png"
+import starIcon from "../../assets/icons/home/star.png"
+import controlPanelIcon from "../../assets/icons/home/control-panel.png"
+import seeIcon from "../../assets/icons/home/see.png"
+import shoppingBegicon from "../../assets/icons/shop/shopping-bag.png"
+import chevronicon from "../../assets/icons/arrows/chevron.png"
 import "../../General.css";
 const steps = [
   {

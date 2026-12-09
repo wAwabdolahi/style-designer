@@ -1,4 +1,4 @@
-import { icons } from "./icons";
+import { icons } from "../../assets/icons";
 import "./OutfitShop.css";
 
 export function MobileHeader({ outfit }) {
@@ -15,7 +15,7 @@ export function MobileHeader({ outfit }) {
 
                 {/* jumps down to the list of items */}
                 <a href="#shop-items" className="mobile-header-link">
-                    <img src={icons.chevron} alt="" className="h-3 w-3 -rotate-90" />
+                    <img src={icons.chevronBlack} alt="" className="h-3 w-3 -rotate-90" />
                     اجرای استایل و گزینه های خرید
                 </a>
             </div>

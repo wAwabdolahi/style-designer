@@ -1,5 +1,5 @@
 import { useRef } from "react";
-import { icons } from "./icons";
+import { icons } from "../../assets/icons";
 import "./SmartSuggest.css";
 
 /*
@@ -61,7 +61,7 @@ export function PhotoUpload({ photo, onChange }) {
                     آپلود از گالری
                 </button>
                 <button type="button" className="source-btn" onClick={() => cameraRef.current.click()}>
-                    <img src={icons.camera} alt="" className="h-5 w-5" />
+                    <img src={icons.cameraBrown} alt="" className="h-5 w-5" />
                     گرفتن عکس با دوربین
                 </button>
             </div>

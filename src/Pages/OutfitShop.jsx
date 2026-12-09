@@ -3,7 +3,7 @@ import { MobileHeader } from "../Components/OutfitShop/MobileHeader";
 import { MobileItemCard } from "../Components/OutfitShop/MobileItemCard";
 import { MobileTotals } from "../Components/OutfitShop/MobileTotals";
 import { OptionColumn } from "../Components/OutfitShop/OptionColumn";
-import { icons } from "../Components/OutfitShop/icons";
+import { icons } from "../assets/icons";
 import { sumPrices } from "../Components/OutfitShop/format";
 import { outfit } from "../data/outfitShop";
 import "../Components/OutfitShop/OutfitShop.css";

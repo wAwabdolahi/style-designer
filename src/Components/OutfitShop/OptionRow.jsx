@@ -1,4 +1,4 @@
-import { icons } from "./icons";
+import { icons } from "../../assets/icons";
 import { formatPrice } from "./format";
 import "./OutfitShop.css";
 
@@ -27,7 +27,7 @@ export function OptionRow({ option, mirrored = false }) {
             <span className="flex items-center gap-2">
                 <span dir="rtl">{formatPrice(option.price)}</span>
                 <img
-                    src={icons.chevron}
+                    src={icons.chevronBlack}
                     alt=""
                     className={`h-4 w-4 ${mirrored ? "scale-x-[-1]" : ""}`}
                 />

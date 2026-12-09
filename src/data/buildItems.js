@@ -1,9 +1,9 @@
-import coat from "../assets/coat.png";
-import coatBlue from "../assets/coat-blue.png";
-import polo from "../assets/item_polo_clean.png";
-import trousers from "../assets/item_trousers_clean.png";
-import belt from "../assets/belt.png";
-import shoe from "../assets/shoe.png";
+import coat from "../assets/images/items/coat.png";
+import coatBlue from "../assets/images/items/coat-blue.png";
+import polo from "../assets/images/items/item_polo_clean.png";
+import trousers from "../assets/images/items/item_trousers_clean.png";
+import belt from "../assets/images/items/belt.png";
+import shoe from "../assets/images/items/shoe.png";
 import { subOptions } from "./buildFilters";
 
 // ---------- DUMMY DATA (replace with your API later) ----------

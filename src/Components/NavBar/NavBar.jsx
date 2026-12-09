@@ -2,15 +2,15 @@ import { useState } from "react";
 import { Link, NavLink, useLocation } from "react-router";
 import "../../General.css";
 import "./NavBar.css";
-import hangerIcon from "../../assets/hanger.png";
-import lineIcon from "../../assets/line.png";
-import searchIcon from "../../assets/search.png";
-import profileIcon from "../../assets/user.png";
-import homeIcon from "../../assets/home-active.png";
-import trendIcon from "../../assets/fire-gray.png";
-import sparkleIcon from "../../assets/sparkle.png";
-import heartIcon from "../../assets/heart.png";
-import infoIcon from "../../assets/info.png";
+import hangerIcon from "../../assets/icons/nav/hanger.png";
+import lineIcon from "../../assets/icons/nav/line.png";
+import searchIcon from "../../assets/icons/nav/search.png";
+import profileIcon from "../../assets/icons/nav/user.png";
+import homeIcon from "../../assets/icons/nav/home-active.png";
+import trendIcon from "../../assets/icons/nav/fire-gray.png";
+import sparkleIcon from "../../assets/icons/nav/sparkle.png";
+import heartIcon from "../../assets/icons/nav/heart.png";
+import infoIcon from "../../assets/icons/nav/info.png";
 
 const menuItems = [
     { label: "خانه", to: "/", icon: homeIcon },

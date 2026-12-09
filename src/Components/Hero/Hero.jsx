@@ -1,9 +1,9 @@
 import "../../General.css";
 import "./Hero.css";
-import desktopImg from "../../assets/HeroDesktop.png";
-import mobileImg from "../../assets/HeroMobile.png";
-import nextArrow from '../../assets/next-white.png';
-import nextBlack from '../../assets/next-black.png';
+import desktopImg from "../../assets/images/hero/HeroDesktop.png";
+import mobileImg from "../../assets/images/hero/HeroMobile.png";
+import nextArrow from '../../assets/icons/arrows/next-white.png';
+import nextBlack from '../../assets/icons/arrows/next-black.png';
 
 export function Hero() {
     return (

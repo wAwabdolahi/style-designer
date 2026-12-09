@@ -1,6 +1,6 @@
 import { AvatarPicker } from "../Auth/AvatarPicker";
 import { TextField } from "../Auth/Fields";
-import { icons } from "../Auth/icons";
+import { icons } from "../../assets/icons";
 import { ProfileSection } from "./ProfileSection";
 
 /*
@@ -9,7 +9,7 @@ import { ProfileSection } from "./ProfileSection";
 */
 export function AccountInfoCard({ photo, onPhotoChange, nameField, phone, onLogout }) {
     return (
-        <ProfileSection icon={icons.user} title="اطلاعات حساب کاربری">
+        <ProfileSection icon={icons.userGray} title="اطلاعات حساب کاربری">
             <div className="mt-4 flex items-start gap-4">
                 <div className="flex min-w-0 flex-1 flex-col gap-3">
                     <TextField

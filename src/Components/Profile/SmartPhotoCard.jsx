@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
 import { FieldError } from "../Auth/Fields";
-import { icons } from "../Auth/icons";
+import { icons } from "../../assets/icons";
 import { validateImage } from "../Auth/validators";
 import { ProfileSection } from "./ProfileSection";
 

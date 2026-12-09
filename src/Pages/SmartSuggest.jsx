@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router";
 import { PhotoUpload } from "../Components/SmartSuggest/PhotoUpload";
 import { QuickFilters } from "../Components/SmartSuggest/QuickFilters";
-import { icons } from "../Components/SmartSuggest/icons";
+import { icons } from "../assets/icons";
 import "../Components/SmartSuggest/SmartSuggest.css";
 
 export function SmartSuggest() {
@@ -33,12 +33,12 @@ export function SmartSuggest() {
 
                 <div className="suggest-actions">
                     <button type="button" className="suggest-primary" onClick={handleSuggest}>
-                        <img src={icons.sparkleWhite} alt="" className="h-5 w-5" />
+                        <img src={icons.starWhite} alt="" className="h-5 w-5" />
                         پیشنهاد بهترین استایل
                     </button>
                     <Link to="/smart/suggestions" className="suggest-secondary">
                         مشاهده تمام استایل‌های پیشنهادی
-                        <img src={icons.arrowLeft} alt="" className="h-5 w-5 scale-x-[-1]" />
+                        <img src={icons.nextBrown} alt="" className="h-5 w-5 scale-x-[-1]" />
                     </Link>
                 </div>
             </section>

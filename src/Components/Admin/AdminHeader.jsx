@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { icons } from "./icons";
+import { icons } from "../../assets/icons";
 import "./Admin.css";
 
 export function AdminHeader() {

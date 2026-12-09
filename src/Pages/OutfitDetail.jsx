@@ -1,18 +1,18 @@
 import { useState } from "react";
 import { Link } from "react-router";
 import "../General.css";
-import setpic from "../assets/trend5.png";
-import hangerIconWhite from "../assets/hanger-white.png";
-import nextIcon from "../assets/next-brown.png";
-import nextIconWhite from "../assets/next-white.png";
-import shoppingBagIcon from "../assets/shopping-bag.png";
-import chevronIcon from "../assets/chevron-black.png";
-import coat from "../assets/coat.png";
-import shirt from "../assets/shirt.png";
-import belt from "../assets/belt.png";
-import pants from "../assets/pants.png";
-import shoe from "../assets/shoe.png";
-import watch from "../assets/watch.png";
+import setpic from "../assets/images/trends/trend5.png";
+import hangerIconWhite from "../assets/icons/nav/hanger-white.png";
+import nextIcon from "../assets/icons/arrows/next-brown.png";
+import nextIconWhite from "../assets/icons/arrows/next-white.png";
+import shoppingBagIcon from "../assets/icons/shop/shopping-bag.png";
+import chevronIcon from "../assets/icons/arrows/chevron-black.png";
+import coat from "../assets/images/items/coat.png";
+import shirt from "../assets/images/items/shirt.png";
+import belt from "../assets/images/items/belt.png";
+import pants from "../assets/images/items/pants.png";
+import shoe from "../assets/images/items/shoe.png";
+import watch from "../assets/images/items/watch.png";
 const outfitItems = [
     { id: 1, name: "ست کامل", image: setpic },
     { id: 2, name: "کت تک", image: coat },

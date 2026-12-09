@@ -1,7 +1,7 @@
-import linkdenIcon from "../../assets/linkedin.png";
-import twitterIcon from "../../assets/twitter.png";
-import instagramIcon from "../../assets/instagram.png";
-import telegramIcon from "../../assets/telegram.png";
+import linkdenIcon from "../../assets/icons/social/linkedin.png";
+import twitterIcon from "../../assets/icons/social/twitter.png";
+import instagramIcon from "../../assets/icons/social/instagram.png";
+import telegramIcon from "../../assets/icons/social/telegram.png";
 import "../../General.css";
 import "./Footer.css";
 export function Footer() {

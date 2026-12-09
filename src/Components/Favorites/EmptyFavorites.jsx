@@ -1,4 +1,4 @@
-import emptyIllustration from "../../assets/emptyFav.png";
+import emptyIllustration from "../../assets/images/emptyFav.png";
 
 export function EmptyFavorites() {
     return (

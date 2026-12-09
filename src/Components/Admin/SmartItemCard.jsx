@@ -2,7 +2,7 @@ import { useState } from "react";
 import { analyzeItemPhoto } from "../../api/adminApi";
 import { ImageBox } from "./ImageBox";
 import { ItemCard } from "./ItemCard";
-import { icons } from "./icons";
+import { icons } from "../../assets/icons";
 import { useImagePicker } from "./useImagePicker";
 import { useItemForm } from "./useItemForm";
 

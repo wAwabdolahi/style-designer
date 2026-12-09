@@ -1,9 +1,9 @@
 
-import golf from "../assets/golf.webp";
-import sport from "../assets/sport.webp";
-import layered from "../assets/layered.png"
-import business from "../assets/business.png";
-import smartCasual from "../assets/casual.png";
+import golf from "../assets/images/categories/golf.webp";
+import sport from "../assets/images/categories/sport.webp";
+import layered from "../assets/images/categories/layered.png"
+import business from "../assets/images/categories/business.png";
+import smartCasual from "../assets/images/categories/casual.png";
 const make = (id, name, tags, image) => ({
     id, name, image,
     subtitle: tags.map((tag) => `#${tag}`).join(" "),

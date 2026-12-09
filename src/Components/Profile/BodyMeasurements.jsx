@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { NumberField, SegmentedToggle, SelectField, FieldLabel } from "../Auth/Fields";
-import { icons } from "../Auth/icons";
+import { icons } from "../../assets/icons";
 import { validateRange } from "../Auth/validators";
 import { ProfileSection } from "./ProfileSection";
 
@@ -12,7 +12,7 @@ const numeric = {
     chest: { label: "دور سینه", unit: "سانتی‌متر", icon: icons.chest, min: 50, max: 200, maxLength: 3 },
     waist: { label: "دور کمر", unit: "سانتی‌متر", icon: icons.waist, min: 40, max: 200, maxLength: 3 },
     hip: { label: "دور باسن", unit: "سانتی‌متر", icon: icons.hip, min: 50, max: 200, maxLength: 3 },
-    pantsSize: { label: "سایز شلوار", unit: "اینچ", icon: icons.pants, min: 20, max: 60, maxLength: 2 },
+    pantsSize: { label: "سایز شلوار", unit: "اینچ", icon: icons.pantsSize, min: 20, max: 60, maxLength: 2 },
 };
 
 const shirtSizes = ["S", "M", "L", "XL", "XXL"];
@@ -68,7 +68,7 @@ export function BodyMeasurements({ body, onChange, showErrors }) {
 
                 {body.gender === "male" ? (
                     <>
-                        <SelectField label="سایز لباس" icon={icons.shirt} value={body.shirtSize} options={shirtSizes} onChange={(value) => onChange("shirtSize", value)} />
+                        <SelectField label="سایز لباس" icon={icons.shirtSize} value={body.shirtSize} options={shirtSizes} onChange={(value) => onChange("shirtSize", value)} />
                         {num("pantsSize")}
                         <SelectField label="قد شلوار" icon={icons.pantsLength} value={body.pantsLength} options={pantsLengths} onChange={(value) => onChange("pantsLength", value)} />
                     </>
@@ -82,7 +82,7 @@ export function BodyMeasurements({ body, onChange, showErrors }) {
             </div>
 
             <p className="info-banner">
-                <img src={icons.info} alt="" className="h-5 w-5 shrink-0" />
+                <img src={icons.infoBrown} alt="" className="h-5 w-5 shrink-0" />
                 تکمیل این بخش اختیاری است اما دقت پرو مجازی هوش‌مصنوعی را چندین برابر می‌کند.
             </p>
         </ProfileSection>

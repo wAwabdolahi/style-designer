@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router";
-import { icons } from "../Components/Auth/icons";
+import { icons } from "../assets/icons";
 import { useField } from "../Components/Auth/useField";
 import { validateName } from "../Components/Auth/validators";
 import { AccountInfoCard } from "../Components/Profile/AccountInfoCard";

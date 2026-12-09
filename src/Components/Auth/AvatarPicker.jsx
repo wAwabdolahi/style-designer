@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import { icons } from "./icons";
+import { icons } from "../../assets/icons";
 import { validateImage } from "./validators";
 import { FieldError } from "./Fields";
 import "./Auth.css";
@@ -30,7 +30,7 @@ export function AvatarPicker({ photo, onChange, label = "افزودن عکس پ�
                 <img src={photo?.url ?? icons.avatar} alt="" className="h-full w-full object-cover" />
             </div>
             <button type="button" className="pill-btn" onClick={() => inputRef.current.click()}>
-                <img src={icons.camera} alt="" className="h-4 w-4" />
+                <img src={icons.cameraBrown} alt="" className="h-4 w-4" />
                 {label}
             </button>
             <input ref={inputRef} type="file" accept="image/*" hidden onChange={handlePick} />

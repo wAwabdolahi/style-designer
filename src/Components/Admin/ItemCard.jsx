@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { TextField } from "../Auth/Fields";
 import { addProduct } from "../../api/adminApi";
-import { icons } from "./icons";
+import { icons } from "../../assets/icons";
 import { SeasonChecks } from "./SeasonChecks";
 import "./Admin.css";
 
