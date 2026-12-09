@@ -1,8 +1,3 @@
-// ALL small icons in one place.
-//   import { icons } from "../../assets/icons";
-//   <img src={icons.cameraBrown} alt="" />
-// Colour variants end with Gray / Brown / White / Black / Active.
-// To add an icon: put the png in the right sub-folder, then add one import and one line below.
 
 // ---- nav ----
 import home from "./nav/home.png";
