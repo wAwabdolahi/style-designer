@@ -3,8 +3,8 @@ import './General.css'
 import { BrowserRouter, Routes, Route } from "react-router";
 import { Layout } from './Components/Layout'
 import { Favorites } from './Pages/Favorites';
-import { Home } from './HomePage'
-import { OutfitDetail } from './Components/OutfitDetail/OutfitDetail'
+import { Home } from './Pages/HomePage'
+import { OutfitDetail } from './Pages/OutfitDetail'
 import { ProductListing } from './Pages/ProductListing'
 import { SmartSuggest } from './Pages/SmartSuggest'
 import { OutfitShop } from './Pages/OutfitShop'

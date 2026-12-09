@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { analyzeItemPhoto } from "../../data/adminApi";
+import { analyzeItemPhoto } from "../../api/adminApi";
 import { ImageBox } from "./ImageBox";
 import { ItemCard } from "./ItemCard";
 import { icons } from "./icons";

@@ -14,7 +14,7 @@ export function SmartSuggest() {
         console.log({ photo, occasion, gender });
     };
     return (
-        <main dir="rtl" className=" bg-cream px-4 py-6 md:px-12 md:py-10">
+        <main dir="rtl" className="bg-cream px-4 py-6 md:px-12 md:py-10">
             <section className="suggest-card">
                 <h1 className="suggest-title">پیشنهاد هوشمند استایل با هوش‌مصنوعی</h1>
                 <p className="suggest-subtitle">

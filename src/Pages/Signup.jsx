@@ -5,7 +5,7 @@ import { AvatarPicker } from "../Components/Auth/AvatarPicker";
 import { TextField } from "../Components/Auth/Fields";
 import { useField } from "../Components/Auth/useField";
 import { digitsOnly, validateName, validatePhone } from "../Components/Auth/validators";
-import { isAdminPhone } from "../config/admin";
+import { isAdminPhone } from "../Config/admin";
 
 export function Signup() {
     const navigate = useNavigate();

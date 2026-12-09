@@ -5,7 +5,7 @@ import { FieldError } from "../Components/Auth/Fields";
 import { OtpInput } from "../Components/Auth/OtpInput";
 import { useCountdown } from "../Components/Auth/useCountdown";
 import { saveUser } from "../Components/Auth/userStorage";
-import { isAdminPhone } from "../config/admin";
+import { isAdminPhone } from "../Config/admin";
 
 const CODE_LENGTH = 5;
 

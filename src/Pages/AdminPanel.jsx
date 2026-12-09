@@ -4,7 +4,7 @@ import { ManualItemCard } from "../Components/Admin/ManualItemCard";
 import { SmartItemCard } from "../Components/Admin/SmartItemCard";
 import { StyleBuilderCard } from "../Components/Admin/StyleBuilderCard";
 import { clearUser, loadUser } from "../Components/Auth/userStorage";
-import { isAdminPhone } from "../config/admin";
+import { isAdminPhone } from "../Config/admin";
 import "../Components/Admin/Admin.css";
 
 export function AdminPanel() {

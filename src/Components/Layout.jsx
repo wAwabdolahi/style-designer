@@ -5,7 +5,7 @@ import { BottomNav } from "./BottomNav/BottomNav";
 
 export function Layout() {
     return (
-        <div className="pb-16 md:pb-0">
+        <div className="flex min-h-dvh flex-col pb-16 md:pb-0 [&>main]:grow [&>footer]:mt-auto">
             <NavBar />
             <Outlet />
             <Footer />

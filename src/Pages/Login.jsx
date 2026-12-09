@@ -3,7 +3,7 @@ import { AuthCard } from "../Components/Auth/AuthCard";
 import { TextField } from "../Components/Auth/Fields";
 import { useField } from "../Components/Auth/useField";
 import { digitsOnly, validatePhone } from "../Components/Auth/validators";
-import { isAdminPhone } from "../config/admin";
+import { isAdminPhone } from "../Config/admin";
 
 export function Login() {
     const navigate = useNavigate();

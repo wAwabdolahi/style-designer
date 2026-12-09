@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { TextField } from "../Auth/Fields";
-import { addProduct } from "../../data/adminApi";
+import { addProduct } from "../../api/adminApi";
 import { icons } from "./icons";
 import { SeasonChecks } from "./SeasonChecks";
 import "./Admin.css";

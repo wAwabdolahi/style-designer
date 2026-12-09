@@ -1,18 +1,18 @@
 import { useState } from "react";
 import { Link } from "react-router";
-import "../../General.css";
-import setpic from "../../assets/trend5.png";
-import hangerIconWhite from "../../assets/hanger-white.png";
-import nextIcon from "../../assets/next-brown.png";
-import nextIconWhite from "../../assets/next-white.png";
-import shoppingBagIcon from "../../assets/shopping-bag.png";
-import chevronIcon from "../../assets/chevron-black.png";
-import coat from "../../assets/coat.png";
-import shirt from "../../assets/shirt.png";
-import belt from "../../assets/belt.png";
-import pants from "../../assets/pants.png";
-import shoe from "../../assets/shoe.png";
-import watch from "../../assets/watch.png";
+import "../General.css";
+import setpic from "../assets/trend5.png";
+import hangerIconWhite from "../assets/hanger-white.png";
+import nextIcon from "../assets/next-brown.png";
+import nextIconWhite from "../assets/next-white.png";
+import shoppingBagIcon from "../assets/shopping-bag.png";
+import chevronIcon from "../assets/chevron-black.png";
+import coat from "../assets/coat.png";
+import shirt from "../assets/shirt.png";
+import belt from "../assets/belt.png";
+import pants from "../assets/pants.png";
+import shoe from "../assets/shoe.png";
+import watch from "../assets/watch.png";
 const outfitItems = [
     { id: 1, name: "ست کامل", image: setpic },
     { id: 2, name: "کت تک", image: coat },
@@ -26,7 +26,7 @@ const outfitItems = [
 export function OutfitDetail() {
     const [isFavorite, setIsFavorite] = useState(false);
     return (
-        <div
+        <main
             dir="rtl"
             className="grid grid-cols-1 md:grid-cols-[0.85fr_1fr_0.85fr] md:grid-rows-[395px] md:[direction:ltr] gap-5 md:gap-6 px-4 py-12 md:px-12 bg-cream-light"
         >
@@ -143,6 +143,6 @@ export function OutfitDetail() {
                     </div>
                 ))}
             </div>
-        </div >
+        </main >
     );
 }

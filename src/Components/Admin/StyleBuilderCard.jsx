@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { buildStyleFromPhoto, sendStyle } from "../../data/adminApi";
+import { buildStyleFromPhoto, sendStyle } from "../../api/adminApi";
 import { ImageBox } from "./ImageBox";
 import { icons } from "./icons";
 import { useImagePicker } from "./useImagePicker";
