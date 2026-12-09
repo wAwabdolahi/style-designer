@@ -14,6 +14,7 @@ import { VerifyCode } from './Pages/VerifyCode'
 import { Profile } from './Pages/Profile'
 import { BuildStyle } from './Pages/BuildStyle';
 import {SuggestedStyles} from './Pages/SuggestedStyles'
+import { AdminPanel } from './Pages/AdminPanel'
 
 function App() {
   return (
@@ -32,6 +33,7 @@ function App() {
           <Route path="/favorites" element={<Favorites />} />
           <Route path="/build" element={<BuildStyle />} />
           <Route path="/smart/suggestions" element={<SuggestedStyles />} />
+          <Route path="/admin" element={<AdminPanel />} />
         </Route>
       </Routes>
     </BrowserRouter>

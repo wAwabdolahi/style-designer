@@ -33,8 +33,6 @@ function Swatch({ option, selected, onToggle }) {
         />
     );
 }
-
-// onlySelected = the short version shown under a closed group
 function OptionList({ group, selected, onToggle, onlySelected = false }) {
     const options = group.options.map(normalize).filter((o) => !onlySelected || selected.includes(o.value));
 
@@ -57,12 +55,6 @@ function OptionList({ group, selected, onToggle, onlySelected = false }) {
     );
 }
 
-/*
-  groups: [{ key, title, field, type?: "colors", options, strongDivider? }]
-  values: { [group.key]: [selected values] }
-  onChange(groupKey, newArray)
-  Closed groups still show what is selected inside them (like in the design).
-*/
 export function GroupedChecklist({ groups, values, onChange }) {
     const baseId = useId();
     const [open, setOpen] = useState([]);

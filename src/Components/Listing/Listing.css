@@ -125,7 +125,7 @@
 @layer components {
     /* cards that can be picked (build-your-style page) */
     .product-card-selectable {
-        @apply cursor-pointer border-2 border-transparent transition-all has-[:focus-visible]:border-brown;
+        @apply cursor-pointer border-2 border-transparent transition-all has-focus-visible:border-brown;
     }
     .product-card-selected {
         @apply border-brown shadow-md;

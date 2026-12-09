@@ -7,7 +7,7 @@ import nextBlack from '../../assets/next-black.png';
 
 export function Hero() {
     return (
-        <section className="relative h-65 overflow-hidden md:h-137.5 rounded-2xl mb-8">
+        <section className="relative h-65 overflow-hidden md:h-137.5 rounded-2xl mb-8 lg:h-210">
             <img
                 src={desktopImg}
                 alt="Our latest collection"

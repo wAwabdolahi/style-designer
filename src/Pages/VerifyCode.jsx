@@ -4,6 +4,8 @@ import { AuthCard } from "../Components/Auth/AuthCard";
 import { FieldError } from "../Components/Auth/Fields";
 import { OtpInput } from "../Components/Auth/OtpInput";
 import { useCountdown } from "../Components/Auth/useCountdown";
+import { saveUser } from "../Components/Auth/userStorage";
+import { isAdminPhone } from "../config/admin";
 
 const CODE_LENGTH = 5;
 
@@ -32,7 +34,11 @@ export function VerifyCode() {
         }
 
         // TODO: check `code` with the backend. On a wrong code: setError("کد وارد شده نادرست است.")
-        navigate(state.next ?? "/profile", { replace: true });
+        saveUser({ phone: state.phone, name: state.name });
+
+        // the admin number always goes to the admin panel
+        const next = isAdminPhone(state.phone) ? "/admin" : state.next ?? "/profile";
+        navigate(next, { replace: true });
     };
 
     const resend = () => {

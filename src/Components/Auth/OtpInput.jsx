@@ -1,11 +1,6 @@
 import { useRef } from "react";
 import { digitsOnly } from "./validators";
 import "./Auth.css";
-
-/*
-  value: array of single characters, e.g. ["2","5","","",""]
-  onChange(newArray)
-*/
 export function OtpInput({ value, onChange, error }) {
     const refs = useRef([]);
     const focus = (i) => refs.current[i]?.focus();
@@ -17,7 +12,7 @@ export function OtpInput({ value, onChange, error }) {
     };
 
     const handleChange = (i, event) => {
-        const digit = digitsOnly(event.target.value).slice(-1); // keep only the last typed digit
+        const digit = digitsOnly(event.target.value).slice(-1); 
         setDigit(i, digit);
         if (digit && i < value.length - 1) focus(i + 1);
     };
@@ -38,7 +33,6 @@ export function OtpInput({ value, onChange, error }) {
     };
 
     return (
-        // dir="ltr": the first digit is the left-most box
         <div dir="ltr" className="otp-row" onPaste={handlePaste}>
             {value.map((digit, i) => (
                 <input

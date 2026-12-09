@@ -3,6 +3,7 @@ import { AuthCard } from "../Components/Auth/AuthCard";
 import { TextField } from "../Components/Auth/Fields";
 import { useField } from "../Components/Auth/useField";
 import { digitsOnly, validatePhone } from "../Components/Auth/validators";
+import { isAdminPhone } from "../config/admin";
 
 export function Login() {
     const navigate = useNavigate();
@@ -14,7 +15,10 @@ export function Login() {
         if (!phone.isValid) return;
 
         // TODO: ask the backend to send a code to phone.value
-        navigate("/verify", { state: { phone: phone.value, next: "/profile" } });
+        // The admin number opens the admin panel after the code is verified.
+        navigate("/verify", {
+            state: { phone: phone.value, next: isAdminPhone(phone.value) ? "/admin" : "/profile" },
+        });
     };
 
     return (

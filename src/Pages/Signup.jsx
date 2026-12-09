@@ -5,6 +5,7 @@ import { AvatarPicker } from "../Components/Auth/AvatarPicker";
 import { TextField } from "../Components/Auth/Fields";
 import { useField } from "../Components/Auth/useField";
 import { digitsOnly, validateName, validatePhone } from "../Components/Auth/validators";
+import { isAdminPhone } from "../config/admin";
 
 export function Signup() {
     const navigate = useNavigate();
@@ -19,7 +20,13 @@ export function Signup() {
         if (!name.isValid || !phone.isValid) return;
 
         // TODO: send name, phone and photo?.file to the backend, then ask it to send the code
-        navigate("/verify", { state: { phone: phone.value, next: "/profile" } });
+        navigate("/verify", {
+            state: {
+                phone: phone.value,
+                name: name.value,
+                next: isAdminPhone(phone.value) ? "/admin" : "/profile",
+            },
+        });
     };
 
     return (
